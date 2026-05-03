@@ -1,0 +1,10 @@
+{
+  "first_name": "ITACHI",
+  "last_name": "UCHIHA",
+  "username": "itachi_uchiha",
+  "pin_hash": "$argon2id$v=19$m=65536,t=3,p=2$Iihp67RQJhVmiCvCNlfGPw$I5vbt1V1UGKLswB79c7ZDQpiOSZLKRU4dVqnyA4V5+U",
+  "security_question": "FAV BROTHER ?",
+  "security_answer_encrypted": "gAAAAABpvA8jy_TH5_YrQtBScVIYWvmKYKhlxpeJ6ik20d2MBFGgdiA8DX0Kb1g4RieLEMXTiPzBK81S7mfSsoZkTuLs8l_qSg==",
+  "aes_key": "HgF-LdEK6SwL9zTIH4kEHFyLohLkUkDWvCeXMog3LUE=",
+  "agent_name": "OROCHIMARU"
+}

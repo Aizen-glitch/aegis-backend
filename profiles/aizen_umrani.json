@@ -1,0 +1,10 @@
+{
+  "first_name": "Aizen",
+  "last_name": "Umrani",
+  "username": "aizen_umrani",
+  "pin_hash": "$argon2id$v=19$m=65536,t=3,p=2$Y/9D6eCTYBKgnDnRm2Lpxg$xTJ1s8/zGj+7Vu4LbrUpE48GgNUbYPgGGyyKaMjgLvw",
+  "security_question": "string",
+  "security_answer_encrypted": "gAAAAABpmmytOzOKMWbApAQFuiKQaO5gs7J93qPQgw7ifSWWRZqmYpYkz0rksJGsDWaM71udPAK-3oQ6ZYLGKSQlW-QmQjReLA==",
+  "aes_key": "EJbMak5_sp1Lh0fDT8g23lr6ehmOaTYrWHDLi39bCHU=",
+  "agent_name": "Aizen"
+}

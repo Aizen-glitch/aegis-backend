@@ -1,0 +1,10 @@
+{
+  "first_name": "itachi",
+  "last_name": "jakhrani",
+  "username": "itachi_jakhrani",
+  "pin_hash": "$argon2id$v=19$m=65536,t=3,p=2$K9XQAnMbLwz/FhZSv10JMQ$keXeWinUn2+Sym8UFZGB4AuMdl5EjhwH60odG9mzqQU",
+  "security_question": "what is my pet name!",
+  "security_answer_encrypted": "gAAAAABprhfAfXTxX47douoi0ZskIbbnFkRR0AoOY-xnGs8MeyaJ7G1wIStP-i8KJMhfM5fz9HEFzACvnboFvwXkNiSnFvVe8bswlQKVMyNCztsTFHY48nX8kvDwHurdjfyWixgdutoJeaGzdUwDVgKK23Yh4QCawg==",
+  "aes_key": "DcnUeqoyVBISEMnjr4TKClNBZH0ib82JpEcZZyW_ZXY=",
+  "agent_name": "aegis"
+}

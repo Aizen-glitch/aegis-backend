@@ -1,0 +1,10 @@
+{
+  "first_name": "amanullah",
+  "last_name": "umrani",
+  "username": "amanullah_umrani",
+  "pin_hash": "$argon2id$v=19$m=65536,t=3,p=2$Kohv0oBqw6H3BYrgzIRGPw$jZh3N86Y3d8rAQQiAXrRg9eWICFumdjyYUntYJR2Bf4",
+  "security_question": "what is your childhoor pet name?",
+  "security_answer_encrypted": "gAAAAABpruWLuK7Q2xbtGoz2KbxAPOd40qbVWiDiD7fyF3Zpg8tkJjGVI1aYKzYDKjnqhl5KQ75Kx2syK5qgcYIF5m5FQZXtNw==",
+  "aes_key": "EM0wISLFK-VIHzBpswB0Cw8hhul1QxK9sKzKqPbxplw=",
+  "agent_name": "aegis"
+}

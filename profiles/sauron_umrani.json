@@ -1,0 +1,10 @@
+{
+  "first_name": "sauron",
+  "last_name": "Umrani",
+  "username": "sauron_umrani",
+  "pin_hash": "$argon2id$v=19$m=65536,t=3,p=2$3wt65ikHUKfpMvNXJ1YoIg$4YAgHdUjb+/wMm682rn40eX07/Q/3WqvR/klY/MA2/E",
+  "security_question": "fav elf?",
+  "security_answer_encrypted": "gAAAAABp0uQBnhEGpxWsEO4tQ4g8iNUtqz8UNXCHSR4pTRdYoy5jnSRJulG-E8zNx4kNHx06jAb2dykivAye2uhbFtpOsppvJQkRnICIGZpJiTT95HiAj9IGenvIvrmQwiBpL_9DsAze",
+  "aes_key": "j7NocA7HNGXs-wlWoK6j0DMuE0aH8dJtDviP4oalgfo=",
+  "agent_name": "Aegis"
+}
