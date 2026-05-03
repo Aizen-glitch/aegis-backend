@@ -1,4 +1,2 @@
 venv/ 
-__pycache__/ 
-*.pyc 
-aegis_audit.db 
+.env 
